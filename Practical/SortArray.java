@@ -6,8 +6,8 @@ public class SortArray{
         int n=sc.nextInt();
         int[] a=new int[n];
         for(int i=0;i<n;i++){
-        System.out.print("Enter element at index number "+i+" : ");
-        a[i]=sc.nextInt();
+            System.out.print("Enter element at index number "+i+" : ");
+            a[i]=sc.nextInt();
         }
         for(int i=0;i<n-1;i++){
             for(int j=0;j<n-1-i;j++){
